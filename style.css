@@ -2837,3 +2837,90 @@ body:has(#sec-quotes:not(.hidden)) #bgm-volume {
         width: 50px;
     }
 }
+
+/* 프로필 카드 */
+#sec-quotes .snap-section .cyber-box {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    min-height: 0;
+
+    padding: clamp(14px, 2.2vw, 24px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+/* 인물 ID */
+#sec-quotes .cyber-box > .absolute {
+    position: static;
+    align-self: flex-start;
+    overflow-wrap: anywhere;
+}
+
+/* 프로필 내부 콘텐츠 */
+#sec-quotes .portrait-content {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* 인물 이미지 영역 */
+#sec-quotes .character-portrait {
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+}
+
+/* 이미지 비율 유지 */
+#sec-quotes .character-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+/* 인물 이름과 대표 대사 */
+#sec-quotes .portrait-content > p {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
+/* 인물 이름 */
+#sec-quotes .portrait-content > p:first-of-type {
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.4;
+}
+
+/* 인물 대표 대사 */
+#sec-quotes .portrait-content > p:last-of-type {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* 명대사 영역 잘림 방지 */
+#sec-quotes .snap-container {
+    height: calc(100dvh - 80px);
+}
+
+#sec-quotes .snap-section {
+    height: auto;
+    min-height: 100%;
+    padding-bottom: 64px;
+}
+
+#sec-quotes .snap-section .grid > div {
+    min-width: 0;
+}
